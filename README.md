@@ -21,14 +21,17 @@ I am a graphic designer specializing in **logo design**, **brand identity**, **T
 ---
 
 ## Portfolio & Profiles
-* **Behance:** [behance.net/suraeasahazad](https://www.behance.net/suraeasahazad)
-* **Fiverr:** [fiverr.com/s/qbj13Kl](https://www.fiverr.com/kaziaklima)
-* **Instagram:** [instagram.com/sahazadidesigns](https://www.instagram.com/sahazadidesigns)
-* **Facebook:** [facebook.com/sahazadi.graphicdesigner](https://www.facebook.com/sahazadi.graphicdesigner)
-* **Pinterest:** [pinterest.com/sahazadidesigns](https://www.pinterest.com/sahazadidesigns)
-* **Dribbble:** [dribbble.com/sahazadidesigns](https://www.dribbble.com/sahazadidesigns)
-* **LinkedIn:** [linkedin.com/in/sahazadidesigns](https://www.linkedin.com/in/sahazadidesigns)
-* **Reddit:** [reddit.com/u/sahazadidesigns](https://www.reddit.com/u/sahazadidesigns)
+
+<p>
+  <a href="https://www.behance.net/suraeasahazad"><img src="https://img.icons8.com/color/48/behance.png" alt="Behance" width="40" height="40"></a>
+  <a href="https://www.fiverr.com/kaziaklima"><img src="https://img.icons8.com/color/48/fiverr.png" alt="Fiverr" width="40" height="40"></a>
+  <a href="https://www.instagram.com/sahazadidesigns"><img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram" width="40" height="40"></a>
+  <a href="https://www.facebook.com/sahazadi.graphicdesigner"><img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook" width="40" height="40"></a>
+  <a href="https://www.pinterest.com/sahazadidesigns"><img src="https://img.icons8.com/color/48/pinterest.png" alt="Pinterest" width="40" height="40"></a>
+  <a href="https://www.dribbble.com/sahazadidesigns"><img src="https://img.icons8.com/color/48/dribbble.png" alt="Dribbble" width="40" height="40"></a>
+  <a href="https://www.linkedin.com/in/sahazadidesigns"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
+  <a href="https://www.reddit.com/u/sahazadidesigns"><img src="https://img.icons8.com/color/48/reddit.png" alt="Reddit" width="40" height="40"></a>
+</p>
 
 ---
 
