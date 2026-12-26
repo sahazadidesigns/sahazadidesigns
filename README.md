@@ -22,7 +22,7 @@ I am a graphic designer specializing in **logo design**, **brand identity**, **T
 
 ## Portfolio & Profiles
 * **Behance:** [behance.net/suraeasahazad](https://www.behance.net/suraeasahazad)
-* **Fiverr:** [fiverr.com/s/qbj13Kl](https://www.fiverr.com/s/qbj13Kl)
+* **Fiverr:** [fiverr.com/s/qbj13Kl](https://www.fiverr.com/kaziaklima)
 * **Instagram:** [instagram.com/sahazadidesigns](https://www.instagram.com/sahazadidesigns)
 * **Facebook:** [facebook.com/sahazadi.graphicdesigner](https://www.facebook.com/sahazadi.graphicdesigner)
 * **Pinterest:** [pinterest.com/sahazadidesigns](https://www.pinterest.com/sahazadidesigns)
